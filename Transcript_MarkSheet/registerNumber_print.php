@@ -1,0 +1,38 @@
+<h4 class="header-title">Transcript Marksheet</h4>
+								 
+                                <div class="single-table">
+								<form action="regNum_Transcript_print.php" method="POST">
+                                    <div class="table-responsive">
+									
+									
+                                        <table class="table table-hover progress-table text-center" id="myTable" form="s">
+                                            <thead class="text-uppercase">
+											<tr align= "center">
+											<td>
+												<div class="dropdown col-lg-12 col-md-4 col-sm-6">
+                                                <label><b>Register Number</b></label>
+												<input class="form-control" type="text" name="regNum" id="regNum" placeholder="Enter Register Number">	
+												</div>
+												</td>
+												
+                                                <td>
+                                                    <label><b>Date of Issue</b></label>
+                                                    <input class="form-control" type="Date" name="issue_date" id="issue_date">
+                                                </td>
+											</tr>
+											<tr>
+												<td colspan="3">
+												<input class="form-control" type="text" name="note" id="note" placeholder="Type the additional note to be printed">
+												</td>
+											</tr>
+											</table>
+											
+										
+										    <div class="modal-footer">
+										        <input type="reset" value="Reset" class="btn btn-secondary">
+                                                <button type="submit" name="save" id="generate" class="btn btn-primary" >Generate</button>
+                                            </div>
+											
+                                    </div>
+									</form>
+                                </div>

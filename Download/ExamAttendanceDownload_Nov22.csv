@@ -1,0 +1,443 @@
+20AG401,Thermodynamics,0,1
+20AG401,Thermodynamics,1,9
+20AG402,"Fluid Mechanics and Hydraulics for Agriculture Engineering",1,2
+20AG403,"Surveying and Leveling for Agriculture Engineering",1,1
+20AG404,"Post-Harvest Technology of Cereals, Pulses and Oil Seeds for Agriculture Engineering",1,1
+20AG501,"Solar System Design and Wind Energy Engineering",0,1
+20AG501,"Solar System Design and Wind Energy Engineering",1,92
+20AG502,"Farm Tractors",0,1
+20AG502,"Farm Tractors",1,92
+20AG503,"Design of Basic Machine Elements",0,2
+20AG503,"Design of Basic Machine Elements",1,91
+20AG504,"Irrigation Automation and Drainage Engineering",0,3
+20AG504,"Irrigation Automation and Drainage Engineering",1,90
+20AG505,"Hydrology and Water Resources Engineering",0,2
+20AG505,"Hydrology and Water Resources Engineering",1,91
+20AG506,"IoT in Agriculture",0,1
+20AG506,"IoT in Agriculture",1,92
+20BM401,"Biosignal Processing",1,4
+20BM406,"Biology for Engineers",0,1
+20BM406,"Biology for Engineers",1,3
+20BM407,"Biology for Electronics Engineers",1,1
+20BM408,"Biology for Computer  Engineers ",0,2
+20BM408,"Biology for Computer  Engineers ",1,66
+20BM501,"Biomedical Image Processing  ",1,30
+20BM502,"Biocontrol System  ",1,30
+20BM503,"Digital Principles in Microprocessor and Microcontroller  ",0,1
+20BM503,"Digital Principles in Microprocessor and Microcontroller  ",1,29
+20BM504,"Biomaterials  ",1,30
+20BM505,"Integrated Circuits for Biomedical Instrumentation  ",1,30
+20BT402,"Plant Biotechnology",1,2
+20BT403,"Programming for Biologists",1,1
+20BT404,"Molecular Biology",1,1
+20BT405,"Basic Industrial Biotechnology",1,1
+20BT501,"Transport Phenomena",1,48
+20BT502,"Genetic Engineering",1,48
+20BT503,"Bioprocess Engineering",1,48
+20BT504,"Instrumental Methods of Analysis",1,48
+20CE401,"Structural Design - Reinforced concrete",1,12
+20CE402,"Theory of Structures",1,1
+20CE403,"Building Construction and Machinery",1,1
+20CE404,"Geotechnical Engineering",1,4
+20CE501,"Structural Design - Advanced Reinforced Concrete",1,38
+20CE502,"Structural Analysis",1,38
+20CE503,"Infrastructure Engineering - Highways",0,1
+20CE503,"Infrastructure Engineering - Highways",1,37
+20CE504,"Irrigation Engineering",1,38
+20CS101,"Computational Thinking and Problem Solving using C",1,1
+20CS201,"Programming in C and Data Structures  ",1,1
+20CS301,"Operating Systems",1,1
+20CS303,"Database Management Systems",1,48
+20CS304,"Object Oriented Programming",1,3
+20CS401,"Advanced Databases",0,1
+20CS401,"Advanced Databases",1,8
+20CS402,"Internet Programming",0,1
+20CS402,"Internet Programming",1,2
+20CS403,"Design and Analysis of Algorithms",1,11
+20CS404,"Advanced Java Programming",1,4
+20CS501,"Software Engineering",0,1
+20CS501,"Software Engineering",1,168
+20CS502,"Compiler Design",1,169
+20CS503,"Data Science and Analytics",1,111
+20CS504,"Computer Networks ",1,169
+20EC203,"Digital principles and system design ",1,1
+20EC307,"Microprocessor and Microcontroller",1,3
+20EC401,"Linear Integrated Circuits",1,5
+20EC404,"Embedded Systems for Agriculture Engineering ",1,1
+20EC501,"Analog Communication",1,80
+20EC502,"Transmission Lines and Networks",1,80
+20EC503,"Control systems",1,80
+20EC504,"Artificial Intelligence and Machine Learning",1,80
+20EE401,"Measurements and Instrumentation",0,2
+20EE401,"Measurements and Instrumentation",1,4
+20EE402,"Electrical Machines and Design - II",0,4
+20EE403,"Control System Engineering",0,7
+20EE403,"Control System Engineering",1,2
+20EE404,"Microprocessor and Microcontroller Design",0,4
+20EE404,"Microprocessor and Microcontroller Design",1,1
+20EE408,"Fundamentals of Electrical and Electronics Engineering",1,3
+20EE501,"Power System Analysis",0,1
+20EE501,"Power System Analysis",1,43
+20EE502,"Power Electronics and Applications",0,1
+20EE502,"Power Electronics and Applications",1,43
+20EE503,"Communication Engineering",0,1
+20EE503,"Communication Engineering",1,43
+20EE504,"Principles of Digital Signal Processing",0,1
+20EE504,"Principles of Digital Signal Processing",1,43
+20EE505,"Instrumentation and Process Control in Food Industries",1,56
+20EN201,"Applied  English Skills",1,1
+20FT304,"Principles of Fluid Mechanics",0,1
+20FT401,"Food Analysis",1,12
+20FT403,"Food Process Calculations",1,3
+20FT404,"Food Additives",1,1
+20FT405,"Fundamentals of Heat and Mass Transfer in Food Industries",0,1
+20FT501,"Food Process Equipment Design",1,56
+20FT502,"Livestock and Fish Processing Technology",1,56
+20FT503,"Biology for Food Technologists",1,56
+20FT504,"BioFermentation and Functional Foods ",1,56
+20IT501,"Computational Intelligence",1,58
+20MA109,"Matrices and Calculus for Mechanical Engineers",1,1
+20MA209,"Laplace Transforms and Advanced Calculus for Mechanical Engineers",1,1
+20MA308,"Probability and Numerical Methods",0,1
+20MA401,"Probability and Statistics for Agriculture Engineers",1,1
+20MA402,"Random Processes and Statistics",1,2
+20MA403,"Probability and Statistics   for Biotechnologists",1,1
+20MA404,"Numerical Methods for Civil Engineers",1,4
+20MA405,"Probability, Statistics and Queueing Theory  ",1,12
+20MA406,"Probability and Random Processes",1,3
+20MA407,"Numerical Methods for Electrical Engineers",0,7
+20MA407,"Numerical Methods for Electrical Engineers",1,5
+20MA409,"Numerical and Statistical Techniques",0,1
+20MA409,"Numerical and Statistical Techniques",1,15
+20ME101,"Introduction to Mechanical Engineering",1,1
+20ME102,"Engineering Graphics and Design",1,1
+20ME201,"Engineering Mechanics",1,1
+20ME401,"Mechanisms and Machines",1,7
+20ME402,"Applied Thermal Science",0,1
+20ME402,"Applied Thermal Science",1,8
+20ME403,"Industrial Automation for PLC",1,5
+20ME501,"Introduction to Internet of things",1,65
+20ME502,"Engineering Materials and Metallurgy",0,2
+20ME502,"Engineering Materials and Metallurgy",1,63
+20ME503,"Heat and Mass Transfer",0,3
+20ME503,"Heat and Mass Transfer",1,62
+20ME504,"Introduction to Robotics",1,65
+20ME505,"Metrology and Measurements",0,1
+20ME505,"Metrology and Measurements",1,64
+20PAG01," Dairy and Food Engineering",0,2
+20PAG01," Dairy and Food Engineering",1,91
+20PBM01,"3D Printing and Artificial Organs ",1,30
+20PBT03,"Protein structures and  Engineering",1,48
+20PBT04,"Marine Biotechnology",1,48
+20PCE05,"Concrete Technology",1,38
+20PCS09,"Full Stack Web Development",1,209
+20PEC03,"Embedded System Design Using PIC Microcontroller",0,1
+20PEC03,"Embedded System Design Using PIC Microcontroller",1,4
+20PEC04,"Protocols in PIC Controller",1,20
+20PEC05,"Synthesis and STA",1,20
+20PEC06,"Embedded Design Using ARM",0,2
+20PEC06,"Embedded Design Using ARM",1,54
+20PEC08,"Overview of Physical design",1,20
+20PEE04,"LabVIEW Programming",0,2
+20PEE04,"LabVIEW Programming",1,42
+20PFT01,"Spices Plantation and Tuber Crops Technology",1,56
+20PME01," Introduction to SCADA and DCS",1,65
+21AD201,"Principles of Artificial Intelligence",1,2
+21AD321,"Principles of Data Science",1,66
+21AG301,"Working Principles of Machines",1,69
+21AG302,"Design of Farm Structures",1,69
+21AG321,"Strength of Materials for Agricultural Engineering",1,69
+21AG322,"Unit Operations in Agriculture Processing",1,69
+21AM201,"Object Oriented programming using Python",1,67
+21AM301,"Introduction to Machine Learning",1,55
+21AM302,"Artificial Intelligence:Principles and Techniques",1,55
+21BM201,Biochemistry,1,2
+21BM202,"Pathology and Microbiology",0,1
+21BM301,"Biosignals and systems ",0,1
+21BM301,"Biosignals and systems ",1,30
+21BM302,"Electron Devices and Biocircuits",0,1
+21BM302,"Electron Devices and Biocircuits",1,30
+21BM303,"Tissue Engineering",0,1
+21BM303,"Tissue Engineering",1,30
+21BM306,"Biology for Computer  Engineers ",0,1
+21BM306,"Biology for Computer  Engineers ",1,133
+21BM321,"Biomedical Instrumentation –I",0,1
+21BM321,"Biomedical Instrumentation –I",1,30
+21BM322,"Biosensors and Transducers   ",0,1
+21BM322,"Biosensors and Transducers   ",1,30
+21BT301,"Environmental Science for Biotechnology",1,46
+21BT302,"Unit Operation and Unit Principles",1,46
+21BT303,"Enzyme Technology",1,46
+21BT321,Biochemistry,1,46
+21BT322,"Basics of Bioinformatics",1,46
+21CE201,"Engineering Mechanics",1,3
+21CE202,"Building Planning and Architecture",1,1
+21CE301,"Engineering Geology ",0,1
+21CE301,"Engineering Geology ",1,23
+21CE321,"Strength of Materials",1,24
+21CE322,Surveying,1,24
+21CE323,"Building Materials Construction and Machinery ",1,24
+21CS201,"Programming in C and Data Structures  ",0,12
+21CS201,"Programming in C and Data Structures  ",1,83
+21CS202,"Operating Systems",1,127
+21CS301,"Advanced Data Structures and Algorithms",0,1
+21CS301,"Advanced Data Structures and Algorithms",1,319
+21CS321,"Database Management Systems",0,1
+21CS321,"Database Management Systems",1,188
+21CS322,"Object Oriented Programming",0,1
+21CS322,"Object Oriented Programming",1,379
+21EC201,"Circuit Analysis",1,1
+21EC203,"Digital principles and system design ",0,4
+21EC203,"Digital principles and system design ",1,38
+21EC301,"Electromagnetic Fields",1,123
+21EC302,"Introductiion to Embedded and VLSI",1,123
+21EC303,"Basics of Electronics and Circuits",1,69
+21EC321,"Electronic Circuits",1,123
+21EC322,"Digital Electronics",1,181
+21EC323,"Microprocessor and Microcontroller",0,1
+21EC323,"Microprocessor and Microcontroller",1,198
+21EE201,"Network Analysis",1,1
+21EE208,"Fundamentals of Electrical and Electronics Engineering",0,1
+21EE208,"Fundamentals of Electrical and Electronics Engineering",1,12
+21EE301,"Generation Transmission and Distribution",1,58
+21EE321,"Electrical Machines and Design-I",1,58
+21EE322,"Semiconductor Devices and IC's",1,58
+21EE323,"Basics of Electrical and Electronics Engineering",1,41
+21FT201,"Food Biochemistry and Human Nutrition",1,1
+21FT202,"Food Microbiology",1,2
+21FT301,"Unit Operations in Food Processing Industries",1,41
+21FT302,"Dairy Engineering",1,41
+21FT303,"Food Additives",1,41
+21IT201,"Web Programming",1,2
+21IT202,"Computer Organization",0,1
+21IT202,"Computer Organization",1,4
+21IT321,"Database Technology",0,1
+21IT321,"Database Technology",1,130
+21IT322,"Web Scripting",1,65
+21MA201,"Laplace Transforms andAdvanced Calculus for Agriculture Engineers",0,1
+21MA201,"Laplace Transforms andAdvanced Calculus for Agriculture Engineers",1,2
+21MA202,"Laplace Transforms and Advanced Calculus for Biomedical Engineers",0,1
+21MA202,"Laplace Transforms and Advanced Calculus for Biomedical Engineers",1,3
+21MA204,"Advanced  Calculus",1,8
+21MA205,"Advanced calculus and Set Algebra",1,2
+21MA206,"Laplace Transforms and Advanced Calculus for Electronics Engineers",1,9
+21MA207,"Laplace Transforms and Advanced Calculus for Electrical Engineers",1,4
+21MA208,"Laplace Transforms and Advanced Calculus for Food Technologists",0,4
+21MA208,"Laplace Transforms and Advanced Calculus for Food Technologists",1,7
+21MA209,"Laplace Transforms and Advanced Calculus for Mechanical Engineers",0,1
+21MA209,"Laplace Transforms and Advanced Calculus for Mechanical Engineers",1,17
+21MA301,"Transforms and Numerical Methods",1,69
+21MA302,"Transforms and Partial Differential Equations for Biomedical Engineers",0,1
+21MA302,"Transforms and Partial Differential Equations for Biomedical Engineers",1,30
+21MA303,"Transforms and numerical methods for Biotechnology",1,46
+21MA304,"Statistics and Optimization techniques",1,24
+21MA305,"Discrete Mathematics",0,1
+21MA305,"Discrete Mathematics",1,319
+21MA306,"Transforms and Partial Differential Equations for Electronics Engineers",1,123
+21MA307,"Transforms and Partial Differential Equations for Electrical Engineers",1,58
+21MA308,"Probability and Numerical Methods",1,41
+21MA309,"Transforms and Boundary Value Problems",0,1
+21MA309,"Transforms and Boundary Value Problems",1,61
+21ME201,"Engineering Mechanics",0,1
+21ME201,"Engineering Mechanics",1,1
+21ME202,"Fundamentals of Mechanical for Electrical applications",1,1
+21ME203,"Engineering Graphics",1,4
+21ME301,"Fluid Mechanics and Hydraulics",1,62
+21ME302,"Applied Thermodynamics",1,41
+21ME321,"Strength of Materials for Mechanical Engineers",0,1
+21ME321,"Strength of Materials for Mechanical Engineers",1,61
+21ME322,"Manufacturing Processes and Automation",1,62
+21ME323,"Machine Drawing Practice",1,62
+21ME324,"Introduction to PLC",1,62
+21PH201,"Applied Physics for Engineering",1,8
+21PH203,"Applied Physics for Civil Engineering",1,1
+AI8014,"Watershed Management",0,1
+AI8020,"Special Farm Equipment ",0,1
+AI8701,"Soil and Water Conservation Engineering",0,1
+AI8702,"Remote Sensing and Geographical Information System",0,1
+BM8075,"Brain computer Interface and its applications",1,2
+BT8691,"Applied Chemical Reaction Engineering",1,1
+CE8091,"Hydrology and Water Resources Engineering",1,1
+CE8395,"Strength of Materials for Mechanical Engineers",0,1
+CS6701,"Cryptography and Network Security",1,1
+CS6704,"Resource Management Techniques",1,1
+CS8078,"Green Computing",1,1
+EC6801,"Wireless Communication",1,1
+EC8092,"Advanced Wireless Communication",0,1
+EC8093,"Digital Image Processing",0,1
+EC8094,"Satellite Communication",0,1
+EC8352,"Signals and Systems",1,2
+EC8701,"Antennas and Microwave Engineering",0,1
+EC8702,"Ad hoc and Wireless Sensor Networks",0,1
+EC8751,"Optical Communication",0,1
+EC8751,"Optical Communication",1,1
+EC8791,"Embedded and Real Time Systems",0,1
+EE8015,"Electric Energy Generation, Utilization and Conservation",1,1
+EI8073,"Biomedical Instrumentation",1,2
+GE8076,"Professional Ethics in Engineering",0,1
+GE8076,"Professional Ethics in Engineering",1,1
+GE8291,"Environmental Science and Engineering",1,1
+MA6151,"Mathematics – I",0,1
+MA6251,"Mathematics - II",1,1
+MA8251,"Engineering Mathematics – II",0,1
+MA8353,"Transforms and Partial Differential Equations",0,1
+MA8391,"Probability and Statistics",1,1
+MA8452,"Statistics and Numerical Methods",0,1
+MA8452,"Statistics and Numerical Methods",1,1
+MF8491,Thermodynamics,1,1
+OIE751,Robotics,0,1
+OME754,"Industrial Safety",1,1
+PH8151,"Engineering Physics",1,1
+U19AEOE001,"Agriculture Waste Management ",0,1
+U19AEOE001,"Agriculture Waste Management ",1,6
+U19AEPE002,"Dairy and Food Engineering – Principles and Products",0,1
+U19AEPE007,"Storage and Packaging Technology ",0,1
+U19AEPE007,"Storage and Packaging Technology ",1,1
+U19AEPE010,"Protected Cultivation",0,8
+U19AEPE010,"Protected Cultivation",1,79
+U19AETH502,"Design of Basic Machine Elements",1,7
+U19AETH504,"IoT in Agriculture",1,1
+U19AETH605,"Soil and Water Conservation Engineering",1,3
+U19AETH706,"Agricultural Economics Extension and Management",1,87
+U19AETL407T,Thermodynamics,1,2
+U19AETL408T,"Surveying and Leveling",0,1
+U19AETL509T,"Solar System Design and Wind Energy Engineering",1,2
+U19AETL510T,"Irrigation Automation and Drainage Engineering",1,2
+U19AETL511T,"Hydrology and Water Resources Engineering",1,5
+U19AETL612T,"Farm Machinery and Equipment",1,1
+U19AETL613T,"Remote Sensing and Geographical Information Systems ",1,1
+U19AETL614T,"Bio Energy - Principles and Applications",1,2
+U19AETL615T,"Fundamentals of PLC and SCADA",1,2
+U19BMPE012,"Biomaterials ",1,3
+U19BMPE014,"Medical Ethics",1,46
+U19BMTH710,Biomechanics,1,46
+U19BMTH711,"Hospital Waste Management",1,46
+U19BMTL510T,"Biomedical image Processing",1,1
+U19BMTL612T,"Medical Assist Devices",1,2
+U19BMTL613T,"Advanced Biomedical Equipments",1,3
+U19BTOE001,"Basics of Bioinformatics",1,159
+U19BTOE004,"Industrial Waste Management",1,46
+U19BTPE003,"Nanobiotechnology ",1,1
+U19BTPE012,"Cancer Biology",1,43
+U19BTTH704,"Downstream Processing",1,43
+U19BTTL407T,"Plant Biotechnology",1,1
+U19BTTL614T,"Applied Chemical Reaction Engineering",1,3
+U19BTTL615T,Immunology,1,5
+U19BTTL616T,"Biological Data Analysis",1,1
+U19CEOE004,"Disaster Prepardness and Management ",0,1
+U19CEOE004,"Disaster Prepardness and Management ",1,1
+U19CEPE002,"Irrigation Engineering",1,1
+U19CEPE006,"Prefabricated Structures ",0,1
+U19CEPE006,"Prefabricated Structures ",1,3
+U19CEPE013,"Ground Water Engineering",1,46
+U19CETH501,"Design of Reinforced Concrete Element",0,1
+U19CETH501,"Design of Reinforced Concrete Element",1,3
+U19CETH502,"Foundation Engineering",0,1
+U19CETH604,"Structural Analysis – II",0,2
+U19CETH604,"Structural Analysis – II",1,2
+U19CETH605,"Railway Engineering",0,2
+U19CETH605,"Railway Engineering",1,3
+U19CETH706,"Design of Prestressed Concrete Elements",1,46
+U19CETH707,"Construction Planning and Management",1,46
+U19CETL410T,"Strength of Materials",0,2
+U19CETL410T,"Strength of Materials",1,3
+U19CETL411T,"Applied Hydraulic Engineering",1,1
+U19CETL412T,"Construction Practises",1,1
+U19CETL516T,"Structural Analysis – I",0,1
+U19CETL516T,"Structural Analysis – I",1,1
+U19CETL518T,"Highway Engineering",0,1
+U19CETL519T,"Concrete Technology",0,1
+U19CETL620T,"Design of Steel Structures",0,2
+U19CETL620T,"Design of Steel Structures",1,3
+U19CETL621T,"Water and Waste water Engineering",0,2
+U19CETL621T,"Water and Waste water Engineering",1,2
+U19CETL722T,"Estimation costing and valuation engineering",1,46
+U19CHOE001,"Environmental Sciences",0,1
+U19CHOE001,"Environmental Sciences",1,219
+U19CSOE001," Software Engineering",0,2
+U19CSOE001," Software Engineering",1,10
+U19CSPE001,"Machine Learining",1,3
+U19CSPE008,"Information Retrieval Techniques",1,106
+U19CSTL101T,"Computational Thinking And Problem Solving",1,1
+U19CSTL408T,"Advanced Databases",1,1
+U19CSTL511T,"Compiler Design",1,5
+U19CSTL512T,"Object Oriented Analysis and Design",1,10
+U19CSTL614T,"Software Engineering",1,10
+U19CSTL615T,"Mobile  Computing ",1,5
+U19CSTL716T,"Cryptography and  Network Security",1,106
+U19ECOE001,"Soft Computing",1,54
+U19ECOE003,"Consumer Electronics",1,1
+U19ECOE006,"Medical Electronics ",1,4
+U19ECPE013,"Clock tree Synthesis and Physical Verification ",1,2
+U19ECPE019,"RTOS Using STM Controller ",1,2
+U19ECPE020,"System Verilog",1,1
+U19ECTH502,"Analog Communication",1,1
+U19ECTH503,"Transmission Lines and Networks",1,2
+U19ECTH505,"Instrumentation and Process Control in Food Industries",0,1
+U19ECTH605,"Antennas and Wave Propagation",1,5
+U19ECTH706,"Wireless Networks",0,1
+U19ECTH706,"Wireless Networks",1,130
+U19ECTL511T,"Digital Principles in Microprocessor and Microcontroller",1,1
+U19ECTL513T,"Microprocessor and Microcontroller",1,3
+U19ECTL614T,"Internet of Things",0,1
+U19ECTL614T,"Internet of Things",1,5
+U19ECTL615T,"Digital Communication",1,3
+U19EEOE001,"Renewable Energy Resources",1,99
+U19EEOE004,"Energy Technology",1,46
+U19EEPE009,"Advanced LabVIEW Programming",1,2
+U19EETH701,"Power System Operation and Control",1,54
+U19EETL614T,"Protection and switch gear",1,1
+U19EETL615T,"Solid State Drives",1,3
+U19EETL716T,"Industrial Embedded System",1,54
+U19FTOE003,"Beverage Technology",1,43
+U19FTPE008,"Engineering Properties of Food Materials",1,2
+U19FTPE010,"Beverage Processing Technology",1,1
+U19FTPE016,"Management of Food Waste",0,1
+U19FTPE016,"Management of Food Waste",1,53
+U19FTTH709,"Professional Ethics in Engineering",0,1
+U19FTTH709,"Professional Ethics in Engineering",1,53
+U19FTTH710,"Food Packaging ",0,1
+U19FTTH710,"Food Packaging ",1,53
+U19FTTH711,"Food Safety Quality and Regulations",0,1
+U19FTTH711,"Food Safety Quality and Regulations",1,53
+U19FTTH712,"Functional Foods and Nutraceuticals",0,1
+U19FTTH712,"Functional Foods and Nutraceuticals",1,53
+U19FTTL401T,"Post Harvest Technology of Cereals Pulses and Oil seeds ",0,1
+U19FTTL613T,"Baking and Confectionery Technology",1,1
+U19ITPE007,"Data Privacy",1,5
+U19ITPE012,"MERN Stack Application Development ",1,1
+U19ITPE013,"Artificial Intelligence",1,3
+U19ITPE015,"Software Project Management",1,53
+U19ITPE018,"Electronic Commerce",1,53
+U19ITTH502,"Computational Intelligence",1,1
+U19ITTH603,"Mobile Communication",1,3
+U19ITTH604,"Information Security",1,2
+U19ITTL506T,"Computer Networks",1,1
+U19ITTL607T,"Machine Learning Techniques",1,4
+U19ITTL608T,"Cloud Computing",1,9
+U19MATH104,"Matrices Solid geometry and Calculus for Civil Engineering ",0,1
+U19MATH109,"Matrices And Calculus For Mechanical Engineering",1,1
+U19MATH319,"Transforms and Numerical Methods for Agriculture Engineering",0,4
+U19MATH321,"Probability Statistics and Optimization Techniques ",1,1
+U19MATH428,"Numerical Methods for Civil Engineering",0,1
+U19MATH428,"Numerical Methods for Civil Engineering",1,5
+U19MATH429,"Probability Statistics and Queueing Theory",1,1
+U19MATH432,"Numerical and Statistical Techniques",1,1
+U19MEPE005,"Industrial Automation using PLC ",1,7
+U19MEPE012,"Non Traditional Machining ",1,1
+U19MEPE014,"Computer Integrated Manufacturing Systems",1,99
+U19MEPE017,"Total Quality Management",0,1
+U19MEPE017,"Total Quality Management",1,152
+U19METH502,"Introduction to Internet of things",1,5
+U19METH504,"Heating Ventilation and Air-Conditioning ",0,1
+U19METH504,"Heating Ventilation and Air-Conditioning ",1,3
+U19METH605,"Design of Transmission Systems",1,21
+U19METH706,"Industry 4.0",0,2
+U19METH706,"Industry 4.0",1,97
+U19METH707,"Principles of Management and Professional Ethics",1,106
+U19METL409T,"Mechanisms and Machines",1,2
+U19METL614T,"Advanced Industrial Robotics",1,5
+U19METL615T,"Additive Manufacturing",1,2
+U19METL616T,"Mechatronics and Image Processing",1,4
+U19METL717T,"Finite Element Analysis",0,2
+U19METL717T,"Finite Element Analysis",1,97

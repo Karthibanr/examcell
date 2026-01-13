@@ -1,0 +1,96 @@
+714017102003,6,ME8692,"Finite Element Analysis",B+,PASS
+714017103008,1,MA8151,"Engineering Mathematics - I",RA,FAIL
+714017103008,2,MA8251,"Engineering Mathematics – II",U,RA*
+714017103008,3,CE8301,"Strength of Materials I",RA,FAIL
+714017103008,3,MA8353,"Transforms and Partial Differential Equations",U,RA*
+714017103008,4,CE8402,"Strength of Materials II",U,RA*
+714017103008,4,MA8491,"Numerical Methods",U,RA*
+714017103008,4,HS8461,"Advanced Reading and Writing",B,PASS
+714017103008,5,EN8491,"Water Supply Engineering",B,PASS
+714017103008,7,OEN751,"Green Building Design ",B,PASS
+714017104056,5,MA8551,"Algebra and Number Theory",B,PASS
+714017106037,7,EC8701,"Antennas and Microwave Engineering",B+,PASS
+714017106109,7,EC8092,"Advanced Wireless Communication",A,PASS
+714017106116,4,EC8451,"Electromagnetic Fields",B,PASS
+714017106116,7,EC8701,"Antennas and Microwave Engineering",B,PASS
+714017106501,4,EC6404,"Linear Integrated Circuits",B+,PASS
+714017106501,4,EE6461,"Electrical Engineering and Control System Laboratory",E,PASS
+714017106501,4,EC6401,"Electronic Circuits II",B,PASS
+714017106501,4,EC6405,"Control System Engineering",B+,PASS
+714017106501,4,MA6451,"Probability and Random Processes",B,PASS
+714017106501,4,EC6411,"Circuit and Simulation Integrated Laboratory",E,PASS
+714017106501,4,EC6402,"Communication Theory",B+,PASS
+714017106501,4,EC6412,"Linear Integrated Circuit Laboratory",E,PASS
+714017106501,4,EC6403,"Electromagnetic Fields",B+,PASS
+714017106501,5,EC6501,"Digital Communication",A,PASS
+714017106501,5,EC6502,"Principles of Digital Signal Processing",B,PASS
+714017106501,5,EC6503,"Transmission Lines and Wave Guides",B,PASS
+714017106501,5,EC6504,"Microprocessor and Microcontroller",B,PASS
+714017106501,5,EC6511,"Digital Signal Processing Laboratory",E,PASS
+714017106501,7,EC8701,"Antennas and Microwave Engineering",B,PASS
+714017106501,7,EC8092,"Advanced Wireless Communication",A,PASS
+714017106501,7,OCY751,"Waste water Manangement",A,PASS
+714017106501,7,EC8751,"Optical Communication",B+,PASS
+714017106501,7,EC8791,"Embedded and Real Time Systems",B+,PASS
+714017106501,8,EC8093,"Digital Image Processing",B,PASS
+714017106501,8,EC8811,"Project Work",B+,PASS
+714017106501,8,EC8094,"Satellite Communication",B+,PASS
+714017108028,7,AI8703,"Bio-Energy Resource Technology",B+,PASS
+714017108053,8,AI8014,"Watershed Management",B+,PASS
+714017108053,8,AI8020,"Special Farm Equipment ",A+,PASS
+714017108108,5,AI8504,"Post Harvest Technology",A,PASS
+714017108108,7,AI8701,"Soil and Water Conservation Engineering",B+,PASS
+714017108108,7,AI8702,"Remote Sensing and Geographical Information System",B+,PASS
+714017108108,8,AI8020,"Special Farm Equipment ",B+,PASS
+714017108114,7,AI8702,"Remote Sensing and Geographical Information System",B+,PASS
+714017108305,7,OME752,"Supply Chain Management",B,PASS
+714017108501,5,AI8502,"Farm Machinery and Equipment",B,PASS
+714017108502,2,MA6251,"Mathematics - II",U,RA*
+714017108502,3,MF8491,Thermodynamics,RA,FAIL
+714017108502,4,CE8091,"Hydrology and Water Resources Engineering",U,RA*
+714017108502,4,GE8291,"Environmental Science and Engineering",U,RA*
+714017108502,7,AI8701,"Soil and Water Conservation Engineering",B+,PASS
+714017108502,7,AI8702,"Remote Sensing and Geographical Information System",A,PASS
+714017108503,4,AI8401,"Unit Operations in Agricultural Processing",B,PASS
+714017108503,4,CE8481,"Strength of Materials Laboratory",B,PASS
+714017108503,4,MA8391,"Probability and Statistics",B,PASS
+714017114019,2,HS8251,"Technical English",B+,PASS
+714017114032,2,MA8251,"Engineering Mathematics – II",A+,PASS
+714017114032,3,MA8353,"Transforms and Partial Differential Equations",B,PASS
+714017114032,4,MA8452,"Statistics and Numerical Methods",A,PASS
+714017114034,4,MA8452,"Statistics and Numerical Methods",U,RA*
+714017114037,3,MA8353,"Transforms and Partial Differential Equations",B+,PASS
+714017114037,4,MA8452,"Statistics and Numerical Methods",A+,PASS
+714017114037,5,OAT551,"Automotive Systems",B+,PASS
+714017114037,5,ME8594,"Dynamics of Machines",B+,PASS
+714017114037,7,ME8792,"Power Plant Engineering",B+,PASS
+714017114037,8,MG8591,"Principles of Management",A,PASS
+714017114037,8,GE8076,"Professional Ethics in Engineering",A,PASS
+714017114040,4,MA8452,"Statistics and Numerical Methods",A+,PASS
+714017114046,4,MA8452,"Statistics and Numerical Methods",A,PASS
+714017114088,7,OMF751,"Lean Six Sigma",B,PASS
+714017114502,3,ME6301,"Engineering Thermodynamics",B,PASS
+714017114502,4,MA8452,"Statistics and Numerical Methods",B+,PASS
+714017114502,7,OMF751,"Lean Six Sigma",B,PASS
+714017114502,8,MG8591,"Principles of Management",B,PASS
+714017121002,3,EC8352,"Signals and Systems",RA,FAIL
+714017121007,3,EC8352,"Signals and Systems",B,PASS
+714017121007,7,BM8701,"Diagnostic and Therapeutic Equipment - II",A,PASS
+714017121028,8,BM8075,"Brain computer Interface and its applications",A,PASS
+714017121030,3,EC8352,"Signals and Systems",U,RA*
+714017121030,4,MA8391,"Probability and Statistics",U,RA*
+714017121030,8,BM8075,"Brain computer Interface and its applications",U,RA*
+714017121059,3,EC8352,"Signals and Systems",B,PASS
+714017121501,3,EC6303,"Signals and Systems",B+,PASS
+714017205301,4,CS8451,"Design and Analysis of Algorithms",B,PASS
+714017205301,4,CS8493,"Operating Systems",B,PASS
+714017205301,5,MA8551,"Algebra and Number Theory",B,PASS
+714017205301,5,OCE552,"Geographic Information System",B+,PASS
+714017205301,5,EC8691,"Microprocessors and Microcontrollers",B+,PASS
+714017205301,7,MG8591,"Principles of Management",A,PASS
+714017205301,7,CS8791,"Cloud Computing",B,PASS
+714017205301,7,CS8792,"Cryptography and Network Security",B,PASS
+714017205301,8,IT8078,"Web Design and Management",B+,PASS
+714017205501,2,MA6251,"Mathematics - II",B,PASS
+714017205501,5,IT6502,"Digital Signal Processing",B+,PASS
+714017218054,3,FD8303,"Food Microbiology",B,PASS
